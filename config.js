@@ -1,6 +1,6 @@
+// Links das pastas da lojinha da Amazon. Para trocar, cole o novo link entre as aspas.
 window.TK_CONFIG = {
-  email: "tkachadosgames@outlook.com",
-  lojaCompleta: "https://a.co/d/0gjWlKOF",
+  lojaCompleta: "https://www.amazon.com.br/shop/influencer-1ef9e7b8?ref_=hype_hm_sf_e",
   links: {
     setup: "https://www.amazon.com.br/shop/influencer-1ef9e7b8/list/27HR46O4YVTH0?ref_=hype_hm_sf_e&tag=marcelotoshir-20",
     cadeirasMesas: "https://www.amazon.com.br/shop/influencer-1ef9e7b8/list/2EX7FYNOEF895?ref_=hype_hm_sf_e&tag=marcelotoshir-20",
