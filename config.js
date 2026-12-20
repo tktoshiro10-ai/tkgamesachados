@@ -1,5 +1,6 @@
 // Links das pastas da lojinha da Amazon. Para trocar, cole o novo link entre as aspas.
 window.TK_CONFIG = {
+  atualizadoEm: "20 de dezembro de 2026",
   lojaCompleta: "https://www.amazon.com.br/shop/influencer-1ef9e7b8?ref_=hype_hm_sf_e",
   links: {
     setup: "https://www.amazon.com.br/shop/influencer-1ef9e7b8/list/27HR46O4YVTH0?ref_=hype_hm_sf_e&tag=marcelotoshir-20",
