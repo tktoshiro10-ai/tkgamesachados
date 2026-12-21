@@ -44,8 +44,9 @@ window.TK_CONFIG = {
     { titulo: "Marvel: Homem de Ferro, o que já se sabe do jogo", pagina: "dica-homem-de-ferro.html" },
     { titulo: "Cadeira gamer: como escolher sem gastar mal", pagina: "dica-cadeira.html" },
     { titulo: "Teclado mecânico: qual switch combina com você", pagina: "dica-teclado.html" },
-    { titulo: "Iluminação no setup: o que faz diferença de verdade", pagina: "dica-iluminacao.html" },
-    { titulo: "Controle no PC: DualSense ou controle do Xbox", pagina: "dica-controle-pc.html" }
+    { titulo: "Monitor gamer 144 Hz, 180 Hz ou 240 Hz: qual vale a pena", pagina: "dica-monitor.html" },
+    { titulo: "SSD para PS5: como saber se é compatível antes de comprar", pagina: "dica-ssd-ps5.html" },
+    { titulo: "Mouse gamer: DPI, peso e formato sem cair no marketing", pagina: "dica-mouse.html" }
   ],
 
   // 6) LISTA DE CATEGORIAS (página de cada uma e chave do link da pasta).
