@@ -81,14 +81,19 @@
     "k": "Switch é a peça embaixo de cada tecla, e é ele que decide barulho, peso e sensação ao digitar. Não existe o melhor para todo mundo: existe o que combina…"
   },
   {
-    "t": "Iluminação no setup: o que faz diferença de verdade",
-    "u": "dica-iluminacao.html",
-    "k": "Luz boa no setup não é só enfeite. Ela cansa menos a vista, deixa a mesa mais bonita na foto e ajuda quem faz live ou grava vídeo. O erro mais comum é…"
+    "t": "Monitor gamer 144 Hz, 180 Hz ou 240 Hz: qual vale a pena",
+    "u": "dica-monitor.html",
+    "k": "Monitor gamer não se escolhe só pelo Hz da caixa. O que decide é quanto FPS seu PC ou console entrega, o tamanho da tela e a resolução que combina com a sua mesa."
   },
   {
-    "t": "Controle no PC: DualSense ou controle do Xbox",
-    "u": "dica-controle-pc.html",
-    "k": "Os dois funcionam no PC, mas a experiência muda. O controle do Xbox é o caminho mais simples: o Windows reconhece de primeira e a maioria dos jogos já…"
+    "t": "SSD para PS5: como saber se é compatível antes de comprar",
+    "u": "dica-ssd-ps5.html",
+    "k": "Nem todo SSD M.2 serve no PS5. A Sony pede NVMe PCIe Gen4, dissipador de calor e medidas certas. Veja a conferência completa antes de gastar."
+  },
+  {
+    "t": "Mouse gamer: DPI, peso e formato sem cair no marketing",
+    "u": "dica-mouse.html",
+    "k": "DPI gigante na caixa não faz mouse bom. O que decide é formato na mão, peso, sensor óptico confiável e polling rate de 1000 Hz. Guia direto para escolher."
   },
   {
     "t": "Setup Gamer Completo",
