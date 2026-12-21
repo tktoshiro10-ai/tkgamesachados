@@ -268,3 +268,10 @@
     if (q) { input.value = q; mostrar(); }
   });
 })();
+
+/* Retira "Gostou? Salvar no Pinterest" e deixa só "Voltar ao topo" (pedido do TK, 21/12/2026) */
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.compartilhar').forEach(function (el) {
+    el.innerHTML = '<a href="#conteudo">Voltar ao topo ↑</a>';
+  });
+});
