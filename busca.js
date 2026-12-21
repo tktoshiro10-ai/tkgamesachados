@@ -23,7 +23,7 @@
   {
     "t": "Conexão sem lag: como melhorar o ping e parar de travar no jogo online",
     "u": "dica-conexao.html",
-    "k": "Internet rápida no teste de velocidade não garante jogo liso. O que manda no jogo online é o ping , o tempo que o seu comando leva para ir ao servidor e…"
+    "k": "Ping alto, jitter e NAT estrito têm conserto: cabo, Wi-Fi certo, QoS, servidor perto e o que DNS não faz. Guia completo sem promessa falsa."
   },
   {
     "t": "Minecraft sem lag: o que seu PC precisa e como ajustar o jogo",
@@ -51,11 +51,6 @@
     "k": "No Fortnite, quem quer desempenho não usa gráfico bonito: usa o modo Performance. Ele corta iluminação e sombra pesadas e é a maior alavanca de FPS que o…"
   },
   {
-    "t": "Windows otimizado para games: os ajustes que realmente funcionam",
-    "u": "dica-windows.html",
-    "k": "Não precisa de programa milagroso nem de mexer no registro. Os ajustes que funcionam estão nas configurações do próprio Windows e levam poucos minutos."
-  },
-  {
     "t": "Valorant sem lag: melhor configuração para FPS alto",
     "u": "dica-valorant.html",
     "k": "No Valorant, FPS alto não é luxo: é informação chegando mais cedo na tela. E a boa notícia é que ele é um jogo leve. O detalhe que muita gente erra é que…"
@@ -71,11 +66,6 @@
     "k": "O Homem de Ferro vai ganhar jogo próprio, feito pelo estúdio Motive, da EA, junto com a Marvel Games. O lançamento está marcado para 2027 , para PS5,…"
   },
   {
-    "t": "Cadeira gamer: como escolher sem gastar mal",
-    "u": "dica-cadeira.html",
-    "k": "Cadeira bonita não é cadeira boa. O que decide se você aguenta horas jogando é altura do assento, apoio da lombar, braço regulável e material que não…"
-  },
-  {
     "t": "Teclado mecânico: qual switch combina com você",
     "u": "dica-teclado.html",
     "k": "Switch é a peça embaixo de cada tecla, e é ele que decide barulho, peso e sensação ao digitar. Não existe o melhor para todo mundo: existe o que combina…"
@@ -86,14 +76,39 @@
     "k": "Monitor gamer não se escolhe só pelo Hz da caixa. O que decide é quanto FPS seu PC ou console entrega, o tamanho da tela e a resolução que combina com a sua mesa."
   },
   {
-    "t": "SSD para PS5: como saber se é compatível antes de comprar",
-    "u": "dica-ssd-ps5.html",
-    "k": "Nem todo SSD M.2 serve no PS5. A Sony pede NVMe PCIe Gen4, dissipador de calor e medidas certas. Veja a conferência completa antes de gastar."
-  },
-  {
     "t": "Mouse gamer: DPI, peso e formato sem cair no marketing",
     "u": "dica-mouse.html",
     "k": "DPI gigante na caixa não faz mouse bom. O que decide é formato na mão, peso, sensor óptico confiável e polling rate de 1000 Hz. Guia direto para escolher."
+  },
+  {
+    "t": "Zelda Ocarina of Time Remake: dicas para começar bem no Switch 2",
+    "u": "dica-zelda-ocarina.html",
+    "k": "Dicas práticas do remake de Ocarina of Time no Switch 2: Threads of Time, garrafas, Cranítulas, feijões mágicos e o que mudou do jogo de 1998."
+  },
+  {
+    "t": "God of War: Sons of Sparta: dicas para começar e platinar",
+    "u": "dica-god-of-war-sons-of-sparta.html",
+    "k": "Guia prático de Sons of Sparta no PS4 e PS5: cores de ataque, parry, orbes, O Poço, Hermes, Erebus e platina em uma jogada, sem perdíveis."
+  },
+  {
+    "t": "Resident Evil Requiem: dicas para começar sem travar e sem gastar munição à toa",
+    "u": "dica-resident-evil-requiem.html",
+    "k": "Dicas práticas de Resident Evil Requiem para iniciante: dificuldade, Grace e Leon, munição, sucata, câmera, requisitos de PC e a DLC de 2027."
+  },
+  {
+    "t": "Call of Duty: Modern Warfare 4: por onde começar, configurações e DMZ sem cair em armadilha",
+    "u": "dica-modern-warfare-4.html",
+    "k": "Guia de iniciante de Modern Warfare 4: campanha primeiro, sensibilidade, FOV, classes, Prestige, DMZ no modo Neutral e requisitos de PC."
+  },
+  {
+    "t": "Onimusha: Way of the Sword: dicas para começar sem apanhar em Kyoto",
+    "u": "dica-onimusha-way-of-the-sword.html",
+    "k": "Dicas de Onimusha: Way of the Sword para iniciante: layout, Issen, almas, upgrades, demo, teste de 5 horas e o que conferir antes de comprar."
+  },
+  {
+    "t": "EA Sports FC 27: dicas para começar bem no Ultimate Team e na Carreira",
+    "u": "dica-ea-sports-fc-27.html",
+    "k": "Dicas do EA Sports FC 27 para iniciante brasileiro: defesa manual, passe, Ultimate Team, Carreira, patch 1.3.0 e o erro de compra do The Grounds."
   },
   {
     "t": "Setup Gamer Completo",
