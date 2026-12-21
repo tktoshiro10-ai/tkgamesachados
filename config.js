@@ -7,10 +7,10 @@ window.TK_CONFIG = {
 
   // 1) DATA "Atualizado em" de todas as páginas.
   //    Para atualizar o site inteiro, troque só esta linha:
-  atualizadoEm: "20 de dezembro de 2026",
+  atualizadoEm: "21 de dezembro de 2026",
 
   // 2) LINK DA LOJINHA COMPLETA na Amazon (botão no fim da página inicial).
-  lojaCompleta: "https://www.amazon.com.br/shop/influencer-1ef9e7b8?ref_=hype_hm_sf_e",
+  lojaCompleta: "https://www.amazon.com.br/shop/influencer-1ef9e7b8?ref_=hype_hm_sf_e&tag=marcelotoshir-20",
 
   // 3) LINKS DAS PASTAS da lojinha (botões das páginas de categoria).
   //    Para trocar um link, cole o novo link completo entre as aspas.
@@ -38,15 +38,18 @@ window.TK_CONFIG = {
     { titulo: "Roblox sem lag: como ajustar no celular e no PC", pagina: "dica-roblox.html" },
     { titulo: "Free Fire: sensibilidade certa para subir capa sem travar", pagina: "dica-freefire.html" },
     { titulo: "Fortnite: melhor configuração para FPS alto no PC", pagina: "dica-fortnite.html" },
-    { titulo: "Windows otimizado para games: os ajustes que realmente funcionam", pagina: "dica-windows.html" },
     { titulo: "Valorant sem lag: melhor configuração para FPS alto", pagina: "dica-valorant.html" },
     { titulo: "GTA 6: quanto espaço precisa e em qual console roda", pagina: "dica-gta6.html" },
     { titulo: "Marvel: Homem de Ferro, o que já se sabe do jogo", pagina: "dica-homem-de-ferro.html" },
-    { titulo: "Cadeira gamer: como escolher sem gastar mal", pagina: "dica-cadeira.html" },
     { titulo: "Teclado mecânico: qual switch combina com você", pagina: "dica-teclado.html" },
     { titulo: "Monitor gamer 144 Hz, 180 Hz ou 240 Hz: qual vale a pena", pagina: "dica-monitor.html" },
-    { titulo: "SSD para PS5: como saber se é compatível antes de comprar", pagina: "dica-ssd-ps5.html" },
-    { titulo: "Mouse gamer: DPI, peso e formato sem cair no marketing", pagina: "dica-mouse.html" }
+    { titulo: "Mouse gamer: DPI, peso e formato sem cair no marketing", pagina: "dica-mouse.html" },
+    { titulo: "Zelda Ocarina of Time Remake: dicas para começar bem no Switch 2", pagina: "dica-zelda-ocarina.html" },
+    { titulo: "God of War: Sons of Sparta: dicas para começar e platinar", pagina: "dica-god-of-war-sons-of-sparta.html" },
+    { titulo: "Resident Evil Requiem: dicas para começar sem travar e sem gastar munição à toa", pagina: "dica-resident-evil-requiem.html" },
+    { titulo: "Call of Duty: Modern Warfare 4: por onde começar, configurações e DMZ sem cair em armadilha", pagina: "dica-modern-warfare-4.html" },
+    { titulo: "Onimusha: Way of the Sword: dicas para começar sem apanhar em Kyoto", pagina: "dica-onimusha-way-of-the-sword.html" },
+    { titulo: "EA Sports FC 27: dicas para começar bem no Ultimate Team e na Carreira", pagina: "dica-ea-sports-fc-27.html" }
   ],
 
   // 6) LISTA DE CATEGORIAS (página de cada uma e chave do link da pasta).
