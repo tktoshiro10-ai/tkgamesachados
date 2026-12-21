@@ -135,3 +135,13 @@ footer .logo{width:92px;height:92px}
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+/* sumário do artigo e compartilhar (21/12/2026) */
+.sumario{background:var(--papel);border:1px solid var(--borda);border-radius:16px;padding:16px 20px;margin:18px 0;max-width:860px}
+.sumario strong{display:block;margin-bottom:8px}
+.sumario ol{margin:0;padding-left:20px;color:var(--texto-suave)}
+.sumario li{margin:4px 0}
+.sumario a{font-weight:700}
+.compartilhar{color:var(--texto-suave);font-size:.95rem;margin-top:24px}
+.compartilhar a{font-weight:800}
+h2[id]{scroll-margin-top:90px}
