@@ -7,10 +7,10 @@
 <meta name="theme-color" content="#111111">
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <title>Conexão sem lag: como melhorar o ping e parar de travar no jogo online | TK Games Achados</title>
-<meta name="description" content="Internet rápida no teste de velocidade não garante jogo liso. O que manda no jogo online é o ping , o tempo que o seu comando leva para ir ao servidor e…">
+<meta name="description" content="Ping alto, jitter e NAT estrito têm conserto: cabo, Wi-Fi certo, QoS, servidor perto e o que DNS não faz. Guia completo sem promessa falsa.">
 <link rel="canonical" href="https://tkgamesachados.com.br/dica-conexao.html">
 <meta property="og:title" content="Conexão sem lag: como melhorar o ping e parar de travar no jogo online | TK Games Achados">
-<meta property="og:description" content="Internet rápida no teste de velocidade não garante jogo liso. O que manda no jogo online é o ping , o tempo que o seu comando leva para ir ao servidor e…">
+<meta property="og:description" content="Ping alto, jitter e NAT estrito têm conserto: cabo, Wi-Fi certo, QoS, servidor perto e o que DNS não faz. Guia completo sem promessa falsa.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://tkgamesachados.com.br/dica-conexao.html">
 <meta property="og:image" content="https://tkgamesachados.com.br/dica-conexao.jpg">
@@ -22,10 +22,10 @@
  "@context": "https://schema.org",
  "@type": "Article",
  "headline": "Conexão sem lag: como melhorar o ping e parar de travar no jogo online",
- "description": "Internet rápida no teste de velocidade não garante jogo liso. O que manda no jogo online é o ping , o tempo que o seu comando leva para ir ao servidor e…",
+ "description": "Ping alto, jitter e NAT estrito têm conserto: cabo, Wi-Fi certo, QoS, servidor perto e o que DNS não faz. Guia completo sem promessa falsa.",
  "image": "https://tkgamesachados.com.br/dica-conexao.jpg",
  "inLanguage": "pt-BR",
- "dateModified": "2026-12-20",
+ "dateModified": "2026-12-21",
  "author": {
   "@type": "Organization",
   "name": "TK Games Achados",
@@ -91,29 +91,81 @@
 <nav class="breadcrumb" aria-label="Você está aqui"><a href="index.html">Início</a> <span aria-hidden="true">›</span> <a href="dicas.html">Dicas</a> <span aria-hidden="true">›</span> <span aria-current="page">Conexão sem lag</span></nav>
 <article class="dica">
 <div class="kicker">Dicas</div><h1>Conexão sem lag: como melhorar o ping e parar de travar no jogo online</h1>
-<p class="byline">Por <a href="curadoria.html">TK Games Achados</a> • Atualizado em <span data-atualizado>20 de dezembro de 2026</span></p>
-<figure><img src="dica-conexao.jpg" alt="Roteador Wi-Fi 6 para conexão sem lag" fetchpriority="high" width="1600" height="900"><figcaption>Imagem: TK Games Achados</figcaption></figure>
-<p>Internet rápida no teste de velocidade não garante jogo liso. O que manda no jogo online é o <strong>ping</strong>, o tempo que o seu comando leva para ir ao servidor e voltar. Ping alto e oscilando é o famoso lag: você atira, o jogo demora a responder e o personagem teleporta.</p>
-<h2 class="subtitulo">Cabo ganha de Wi-Fi</h2>
-<p>Se der, jogue com cabo de rede ligado direto no roteador. Cabo não sofre com parede, vizinho no mesmo canal nem interferência. É a mudança que mais estabiliza o ping, sem gastar com plano novo.</p>
-<h2 class="subtitulo">Se for Wi-Fi, faça do jeito certo</h2>
+<p class="byline">Por <a href="curadoria.html">TK Games Achados</a> • Atualizado em <span data-atualizado>21 de dezembro de 2026</span> • 10 min de leitura
+<figure><img src="dica-conexao.jpg" alt="Roteador Wi-Fi 6 para conexão sem lag" fetchpriority="high" width="1200" height="675"><figcaption>Imagem: TK Games Achados</figcaption></figure>
+<nav class="sumario" aria-label="Neste guia"><strong>Neste guia</strong><ol><li><a href="#primeiro-meca-do-jeito-certo">Primeiro, meça do jeito certo</a></li><li><a href="#cabo-ganha-de-wi-fi-sempre">Cabo ganha de Wi-Fi, sempre</a></li><li><a href="#se-for-wi-fi-faca-do-jeito-certo">Se for Wi-Fi, faça do jeito certo</a></li><li><a href="#a-casa-inteira-jogando-contra-bufferbloat-e-qos">A casa inteira jogando contra: bufferbloat e QoS</a></li><li><a href="#nat-quando-o-problema-nao-e-lag-e-nao-conseguir-jogar">NAT: quando o problema não é lag, é não conseguir jogar</a></li><li><a href="#servidor-perto-ping-baixo">Servidor perto, ping baixo</a></li><li><a href="#a-verdade-sobre-dns">A verdade sobre DNS</a></li><li><a href="#checklist-rapido-na-ordem">Checklist rápido, na ordem</a></li></ol></nav>
+
+<p>Internet rápida no teste de velocidade não garante jogo liso. O que manda no jogo online é o <strong>ping</strong>: o tempo que o seu comando leva para ir até o servidor e voltar, medido em milissegundos. Ping baixo e estável é jogo respondendo na hora. Ping alto, ou ping que fica pulando de 20 para 200, é o famoso lag: você atira, o jogo demora a registrar, o personagem teleporta e o tiro que acertou na sua tela não conta.</p>
+<p>Este guia separa o que realmente derruba o lag do que é conversa fiada. São cinco frentes, nesta ordem: o caminho dentro da sua casa, a faixa do Wi-Fi, a fila do roteador quando a casa inteira usa a internet, o tipo de NAT do console e a distância até o servidor do jogo. No fim, a verdade sobre DNS, que é o ajuste mais vendido como milagre e o que menos mexe no ping da partida.</p>
+<h2 class="subtitulo" id="primeiro-meca-do-jeito-certo">Primeiro, meça do jeito certo</h2>
+<p>Antes de mexer em qualquer configuração, descubra onde está o problema. Três números importam: ping em repouso, ping com a casa usando a internet e perda de pacotes. Jogo online usa pouca banda — o que ele não tolera é demora e instabilidade. Um plano de 500 mega com ping oscilando joga pior que um plano de 100 mega com ping firme.</p>
 <ul>
-<li>Roteador no centro da casa, em lugar alto e aberto. Dentro de armário ou atrás da TV, o sinal morre.</li>
-<li>Perto do roteador, use a rede de <strong>5 GHz</strong>, mais rápida. Longe, a de <strong>2,4 GHz</strong> alcança mais.</li>
-<li>Pause download, atualização e vídeo em 4K de outras pessoas da casa durante a partida. Banda dividida vira lag.</li>
-<li>Reinicie o roteador de vez em quando e mantenha o firmware atualizado pelo aplicativo ou painel dele.</li>
+<li><strong>Ping em repouso:</strong> com ninguém baixando nada, o número que o próprio jogo mostra na partida é a referência mais honesta. Anote em dois ou três horários diferentes.</li>
+<li><strong>Ping sob carga:</strong> peça para alguém da casa começar um download grande ou subir fotos para a nuvem e olhe o ping de novo. Se ele explodir só nessa hora, o problema tem nome: bufferbloat, explicado mais abaixo.</li>
+<li><strong>Perda de pacotes:</strong> se o jogo mostra porcentagem de perda, qualquer valor constante acima de zero já causa travamento e tiro que não registra. Perda costuma ser Wi-Fi fraco, cabo danificado ou problema da operadora.</li>
 </ul>
-<h2 class="subtitulo">Ajustes no roteador que ajudam</h2>
-<p>Se o seu roteador tem <strong>QoS</strong>, ative e priorize o console ou o PC onde você joga: assim o jogo passa na frente do resto da casa. Casa grande ou com dois andares pede sistema <strong>mesh</strong>, que cobre sem ponto morto, melhor que repetidor barato.</p>
-<p>Um DNS público rápido, como Cloudflare ou Google, pode fazer as páginas começarem a abrir mais rápido. Mas atenção: DNS não aumenta a velocidade do plano nem baixa o ping dentro da partida. Quem promete “lag zero” só com DNS está vendendo ilusão.</p>
-<h2 class="subtitulo">Servidor perto, ping baixo</h2>
-<p>Quando o jogo deixa escolher região, escolha o servidor mais perto de você, geralmente o do Brasil ou da América do Sul. Servidor longe é ping alto garantido, mesmo com internet boa. E plano mais rápido, sozinho, não resolve: velocidade é quanto baixa, ping é quanto demora.</p>
-<div class="resumo"><strong>Resumo:</strong> cabo se der, roteador bem posicionado, 5 GHz perto, QoS priorizando o jogo e servidor perto. É isso que derruba o lag de verdade.</div>
-<div class="resumo"><strong>Continue na categoria:</strong> <a href="casa-conectada.html">Casa Conectada e Utilidades</a> — Veja roteadores e eletrônicos para melhorar a internet em casa.</div>
+<p>Com esses três números na mão, você para de trocar configuração no escuro e ataca a causa certa.</p>
+<h2 class="subtitulo" id="cabo-ganha-de-wi-fi-sempre">Cabo ganha de Wi-Fi, sempre</h2>
+<p>Se der para passar um cabo de rede do roteador até o console ou PC, faça isso antes de qualquer outro ajuste. Cabo não sofre com parede, com a rede do vizinho no mesmo canal, nem com micro-ondas e outros aparelhos disputando o ar. É a mudança que mais estabiliza ping e zera perda de pacotes, sem pagar plano novo. A própria PlayStation recomenda conexão com fio quando possível nas páginas de suporte de erro de rede, e o mesmo vale para Xbox e PC.</p>
+<p>Detalhes que fazem diferença no cabo:</p>
+<ul>
+<li>Use cabo <strong>Cat5e ou Cat6</strong>, que aguentam gigabit com folga nas distâncias de uma casa. Cabo antigo, amassado ou com conector folgado pode derrubar a conexão para 100 mega ou gerar perda de pacotes.</li>
+<li>Ligue direto no roteador principal. Passar por repetidor, adaptador de tomada ou switch barato no meio do caminho reintroduz o problema.</li>
+<li>Se o roteador fica longe e não dá para passar cabo pela casa, um sistema <strong>mesh</strong> com um ponto perto do console e cabo do ponto até o console costuma ser o meio-termo mais estável. Repetidor barato comum, que só repete o sinal fraco, geralmente piora.</li>
+</ul>
+<h2 class="subtitulo" id="se-for-wi-fi-faca-do-jeito-certo">Se for Wi-Fi, faça do jeito certo</h2>
+<p>Sem cabo, o Wi-Fi precisa ser bem montado. A maioria dos problemas de lag no Wi-Fi é posição e faixa errada, não falta de velocidade do plano.</p>
+<ul>
+<li><strong>Posição do roteador:</strong> centro da casa, em lugar alto e aberto. Dentro de armário, atrás da TV ou no chão atrás do sofá, o sinal morre antes de chegar ao quarto.</li>
+<li><strong>Faixa de 5 GHz perto, 2,4 GHz longe:</strong> a rede de 5 GHz é mais rápida e menos congestionada, mas atravessa parede pior. Console no mesmo cômodo ou a uma parede de distância: 5 GHz. Console longe, com várias paredes: a de 2,4 GHz alcança mais, ou então é caso de mesh/cabo. No PS5 dá para fixar a faixa em Configurações, Rede, Configurações, Configurar conexão com a Internet, botão Options sobre a rede.</li>
+<li><strong>Canal congestionado:</strong> em prédio, dezenas de redes disputam os mesmos canais, principalmente no 2,4 GHz. Se o roteador permite escolher canal, os canais 1, 6 e 11 são os que não se sobrepõem nessa faixa. No 5 GHz há muito mais canais livres.</li>
+<li><strong>Console fora de móvel fechado:</strong> deixar o console dentro de rack fechado prejudica tanto o sinal quanto a ventilação.</li>
+<li><strong>Firmware atualizado:</strong> roteador com software velho tem bug de Wi-Fi e de fila que já foi corrigido. Atualize pelo aplicativo ou painel do fabricante e reinicie o aparelho de vez em quando — desligar da tomada por alguns minutos limpa estados travados.</li>
+</ul>
+<h2 class="subtitulo" id="a-casa-inteira-jogando-contra-bufferbloat-e-qos">A casa inteira jogando contra: bufferbloat e QoS</h2>
+<p>Este é o lag mais comum e o menos entendido. A cena é conhecida: sozinho, o ping fica em 20 ms. Alguém começa a baixar um jogo, subir vídeo ou assistir em 4K, e o ping pula para 200 ms. O teste de velocidade continua mostrando número bonito, porque ele mede banda, não demora sob carga.</p>
+<p>O nome disso é <strong>bufferbloat</strong>: quando o canal enche, o roteador e o modem guardam os pacotes numa fila gigante em vez de despachar com agilidade. Os pacotinhos do seu jogo ficam presos atrás de um download enorme, esperando a vez. O upload costuma ser o pior lado, porque é a via mais estreita da conexão: um backup de fotos no celular pode arruinar a partida de todo mundo.</p>
+<p>Como resolver, do mais simples ao mais completo:</p>
+<ul>
+<li><strong>Pause o resto durante a partida:</strong> download de jogo, atualização de sistema e backup em nuvem podem esperar. É a solução imediata e gratuita.</li>
+<li><strong>QoS no roteador:</strong> se o seu roteador tem QoS (qualidade de serviço), ative e priorize o console ou PC onde você joga. Assim o tráfego do jogo passa na frente do resto da casa.</li>
+<li><strong>Limite de banda por aparelho:</strong> alguns roteadores permitem teto de velocidade para TV, celular e computador de download. Limitar quem baixa pesado a uma parte do plano já protege o ping.</li>
+<li><strong>SQM (CAKE ou FQ-CoDel):</strong> é a solução de verdade para bufferbloat, presente em roteadores mais avançados e firmwares como OpenWrt e alguns modelos ASUS. Em vez de fila gigante, ele organiza o tráfego para nenhum pacote esperar demais. Se você for trocar de roteador pensando em jogo, procure esse recurso pelo nome.</li>
+</ul>
+<p>Para confirmar se o seu problema é bufferbloat, rode um teste de ping sob carga com o computador ligado no cabo: ele mede o ping parado e o ping com download e upload saturados. Se o número sob carga subir dezenas ou centenas de milissegundos, você achou o culpado — e a correção é QoS/SQM, não plano mais rápido.</p>
+<h2 class="subtitulo" id="nat-quando-o-problema-nao-e-lag-e-nao-conseguir-jogar">NAT: quando o problema não é lag, é não conseguir jogar</h2>
+<p>Se o sintoma é outro — não entra na partida com amigo, chat de voz não conecta, demora para achar jogo, erro ao hospedar sala — o suspeito é o <strong>tipo de NAT</strong>. NAT é a tradução que o roteador faz entre a sua rede e a internet; o tipo indica o quanto outros jogadores conseguem se conectar ao seu console.</p>
+<ul>
+<li><strong>Xbox:</strong> NAT aberta joga com todo mundo e hospeda partida; moderada joga com a maioria, mas pode falhar com outros moderados e estritos; estrita só conecta com NAT aberta e não hospeda. Veja em Configurações, Geral, Configurações de rede.</li>
+<li><strong>PlayStation:</strong> Tipo 1 e Tipo 2 são os bons para jogar; Tipo 3 limita a comunicação com outros jogadores. Veja no teste de conexão do console.</li>
+</ul>
+<p>A correção, na ordem: ative o <strong>UPnP</strong> no roteador, que deixa o console abrir sozinho as portas de que precisa — resolve a maioria dos casos. Se já estiver ativo e continuar estrito, desligue, reinicie roteador e console, religue e teste de novo. Persistindo, o caminho é reservar um IP fixo para o console e redirecionar as portas dele manualmente, seguindo a lista oficial da plataforma. Use um método de cada vez: UPnP, redirecionamento e DMZ ao mesmo tempo confundem o teste do console. DMZ, que expõe o console direto à internet, é último recurso, não primeiro passo.</p>
+<p>Dois vilões escondidos: <strong>NAT dupla</strong>, quando o modem da operadora e o seu roteador fazem tradução ao mesmo tempo — a correção é colocar o modem em modo bridge ou deixar só um aparelho roteando; e <strong>CGNAT</strong>, quando a operadora compartilha um IP público entre vários clientes, comum em internet via rádio, 5G residencial e alguns planos de fibra. Com CGNAT, nenhum ajuste no seu roteador abre o NAT: a solução é pedir IP público à operadora, às vezes como serviço pago, ou trocar de plano. Se você já tentou tudo e o NAT continua estrito, desconfie disso e ligue para a operadora perguntando diretamente se a sua conexão está atrás de CGNAT.</p>
+<h2 class="subtitulo" id="servidor-perto-ping-baixo">Servidor perto, ping baixo</h2>
+<p>Parte do ping é física pura: o sinal viaja até o servidor e volta, e distância vira milissegundo. Quando o jogo deixa escolher região, escolha o servidor mais perto — geralmente Brasil ou América do Sul. Jogar em servidor dos Estados Unidos ou da Europa garante ping alto mesmo com a melhor internet do mundo, e nenhum ajuste em casa compensa a distância.</p>
+<p>Isso também explica por que plano mais rápido, sozinho, não resolve lag: velocidade é quanto você baixa por segundo, ping é quanto demora cada comando. Jogo online transfere pouco dado, mas exige resposta imediata. Trocar de 200 para 600 mega sem mudar rota, Wi-Fi e fila não muda a partida.</p>
+<h2 class="subtitulo" id="a-verdade-sobre-dns">A verdade sobre DNS</h2>
+<p>DNS é a lista telefônica da internet: traduz o nome do site ou serviço para o endereço numérico. Trocar o DNS da operadora por um público rápido, como o 1.1.1.1 da Cloudflare ou o 8.8.8.8 do Google, pode fazer páginas e lojas começarem a abrir mais rápido e, em alguns casos, resolver serviço que não conecta por DNS instável da operadora.</p>
+<p>Mas atenção, porque aqui mora a promessa falsa: <strong>DNS não aumenta a velocidade do plano e não baixa o ping dentro da partida</strong>. Depois que a conexão com o servidor do jogo já foi estabelecida, o DNS sai de cena; quem manda é a rota, o Wi-Fi, a fila do roteador e a distância. Quem promete “lag zero” só trocando DNS está vendendo ilusão. Troque se quiser pela navegação e pela estabilidade de resolução — só não espere milagre no jogo.</p>
+<h2 class="subtitulo" id="checklist-rapido-na-ordem">Checklist rápido, na ordem</h2>
+<ul>
+<li>1. Cabo de rede direto no roteador, se der. Resolve a maior parte dos casos.</li>
+<li>2. Sem cabo: roteador no centro e alto, console perto, 5 GHz se estiver perto, 2,4 GHz ou mesh se estiver longe.</li>
+<li>3. Ping explode quando alguém usa a internet? É bufferbloat: pause downloads, ative QoS e, ao trocar de roteador, procure SQM/CAKE.</li>
+<li>4. Não conecta com amigo ou chat falha? Veja o tipo de NAT, ative UPnP e desconfie de NAT dupla e CGNAT.</li>
+<li>5. Região do servidor sempre a mais perto de você.</li>
+<li>6. Firmware do roteador atualizado e reinício de vez em quando.</li>
+<li>7. DNS público é opcional para navegação; não é conserto de ping.</li>
+</ul>
+<div class="resumo"><strong>Resumo:</strong> cabo se der, Wi-Fi bem posicionado na faixa certa, QoS/SQM contra o bufferbloat, NAT aberta com UPnP e servidor perto. É isso que derruba o lag de verdade — plano mais rápido e DNS milagroso, não.</div>
+<div class="resumo"><strong>Continue na categoria:</strong> veja roteadores e eletrônicos para melhorar a internet em casa em <a href="casa-conectada.html">Casa Conectada e Utilidades</a> e o <a href="roteadores.html">guia de roteadores gamer</a>.</div>
+<h2 class="subtitulo">Fontes</h2>
+<ul><li>PlayStation — suporte de conectividade e configuração de rede do PS5: <a href="https://www.playstation.com/pt-br/support/connectivity/" target="_blank" rel="noopener">playstation.com/pt-br/support/connectivity</a></li><li>PlayStation — erro de rede NW-102254-4 (cabo, proximidade do roteador e reinício): <a href="https://www.playstation.com/pt-br/support/error-codes/ps5/nw-102254-4/" target="_blank" rel="noopener">playstation.com — código NW-102254-4</a></li><li>Cloudflare — anúncio oficial do DNS 1.1.1.1 e o que o DNS faz: <a href="https://blog.cloudflare.com/announcing-1111" target="_blank" rel="noopener">blog.cloudflare.com/announcing-1111</a></li><li>Guia especializado de tipo de NAT no Xbox, PS5 e Switch (aberta, moderada, estrita, UPnP e CGNAT): <a href="https://portchecker.cc/en/guides/nat-type" target="_blank" rel="noopener">portchecker.cc — NAT type</a></li><li>Teste e explicação de bufferbloat, ping sob carga e correção com QoS/SQM: <a href="https://www.xbitlabs.com/pt/bufferbloat-test/" target="_blank" rel="noopener">xbitlabs.com — teste de bufferbloat</a></li></ul>
+<p class="compartilhar">Gostou? <a href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Ftkgamesachados.com.br%2Fdica-conexao.html&description=Conex%C3%A3o%20sem%20lag%3A%20como%20melhorar%20o%20ping%20e%20parar%20de%20travar%20no%20jogo%20online%20%E2%80%94%20TK%20Games%20Achados" target="_blank" rel="noopener">Salvar no Pinterest</a> · <a href="#conteudo">Voltar ao topo ↑</a></p>
 </article>
 <aside class="authorbox"><img class="logo" src="logo.jpg" alt="Logo TK Games Achados" loading="lazy" width="1024" height="1024"><div><strong>Curadoria TK Games Achados</strong><p>Antes de indicar um produto, a curadoria faz uma pesquisa detalhada: confere nome, modelo e especificações nas informações do fabricante, compara modelos parecidos e lê avaliações e relatos de quem já usa.</p><a class="arrow" href="curadoria.html">Como funciona a curadoria →</a></div></aside>
 <!-- ===== RELACIONADOS ===== -->
-<section aria-label="Continue lendo"><div class="kicker">Relacionados</div><h2>Continue lendo</h2><div class="grid"><a class="card" href="dica-minecraft.html"><img src="dica-minecraft.jpg" alt="Imagem ilustrativa de Minecraft" loading="lazy" decoding="async" width="1920" height="1080"><h3>Minecraft sem lag: o que seu PC precisa e como ajustar o jogo</h3><p>Em 2026 a Mojang subiu os requisitos do Minecraft Java pela primeira vez em 17 anos. PC que rodava antes pode travar agora. Mas ajuste errado também…</p><span class="arrow">Ler dica →</span></a><a class="card" href="dica-megaman.html"><img src="dica-megaman.jpg" alt="Imagem ilustrativa de Mega Man: Dual Override" loading="lazy" decoding="async" width="1280" height="784"><h3>Mega Man: Dual Override chega em abril de 2027</h3><p>A Capcom marcou o lançamento de Mega Man: Dual Override para 23 de abril de 2027 , nos 40 anos da franquia, que estreou em 1987. A pré-venda já abriu…</p><span class="arrow">Ler dica →</span></a><a class="card" href="dica-roblox.html"><img src="dica-roblox.jpg" alt="Imagem ilustrativa de Roblox" loading="lazy" decoding="async" width="1280" height="720"><h3>Roblox sem lag: como ajustar no celular e no PC</h3><p>Roblox travando quase sempre é uma de duas coisas: FPS baixo, que é o aparelho sofrendo, ou ping alto, que é a internet. O ajuste certo depende de qual…</p><span class="arrow">Ler dica →</span></a></div></section>
+<section aria-label="Continue lendo"><div class="kicker">Relacionados</div><h2>Continue lendo</h2><div class="grid"><a class="card" href="dica-minecraft.html"><img src="dica-minecraft.jpg" alt="Steve e Alex em um mundo de blocos do Minecraft, com biomas, animais e o logotipo do jogo" loading="lazy" decoding="async" width="1200" height="675"><h3>Minecraft sem lag: o que seu PC precisa e como ajustar o jogo</h3><p>Em 2026 a Mojang subiu os requisitos do Minecraft Java pela primeira vez em 17 anos. PC que rodava antes pode travar agora. Mas ajuste errado também…</p><span class="arrow">Ler dica →</span></a><a class="card" href="dica-megaman.html"><img src="dica-megaman.jpg" alt="Gameplay de Mega Man: Dual Override em fase diurna colorida, com Mega Man em plataforma diante de robôs gigantes" loading="lazy" decoding="async" width="1200" height="675"><h3>Mega Man: Dual Override chega em abril de 2027</h3><p>A Capcom marcou o lançamento de Mega Man: Dual Override para 23 de abril de 2027, no ano dos 40 anos da franquia, que estreou em 1987. A pré-venda já abriu…</p><span class="arrow">Ler dica →</span></a><a class="card" href="dica-roblox.html"><img src="dica-roblox.jpg" alt="Mosaico oficial do Roblox com cartões de várias experiências de corrida, aventura, terror e simulação" loading="lazy" decoding="async" width="1200" height="675"><h3>Roblox sem lag: como ajustar no celular e no PC</h3><p>Roblox travando quase sempre é uma de duas coisas: FPS baixo, que é o aparelho sofrendo, ou ping alto, que é a internet. O ajuste certo depende de qual…</p><span class="arrow">Ler dica →</span></a></div></section>
 </div></main>
 <!-- ===== RODAPÉ (categorias, páginas e Pinterest) ===== -->
 <footer><div class="wrap">
