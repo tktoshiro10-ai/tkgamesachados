@@ -7,7 +7,7 @@ window.TK_CONFIG = {
 
   // 1) DATA "Atualizado em" de todas as páginas.
   //    Para atualizar o site inteiro, troque só esta linha:
-  atualizadoEm: "21 de dezembro de 2026",
+  atualizadoEm: "23 de dezembro de 2026",
 
   // 2) LINK DA LOJINHA COMPLETA na Amazon (botão no fim da página inicial).
   lojaCompleta: "https://www.amazon.com.br/shop/influencer-1ef9e7b8?ref_=hype_hm_sf_e&tag=marcelotoshir-20",
