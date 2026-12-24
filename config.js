@@ -23,12 +23,8 @@ window.TK_CONFIG = {
     casaConectada: "https://www.amazon.com.br/shop/influencer-1ef9e7b8/list/2JVL9PUTD6NQY?ref_=hype_hm_sf_e&tag=marcelotoshir-20"
   },
 
-  // 4) REDES SOCIAIS do site.
-  redes: {
-    pinterest: "https://www.pinterest.com/tkachados/"
-  },
 
-  // 5) LISTA DE ARTIGOS (referência para conferir o que existe).
+  // 4) LISTA DE ARTIGOS (referência para conferir o que existe).
   //    Artigo novo também entra na grade do dicas.html, no índice do
   //    busca.js e no sitemap.xml — veja o LEIA-ME-edicao.txt.
   artigos: [
