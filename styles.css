@@ -114,7 +114,6 @@ footer{border-top:1px solid var(--borda);background:#fff;padding:38px 0 96px;tex
 footer .logo{width:92px;height:92px}
 .footlinks{display:flex;justify-content:center;gap:6px 18px;flex-wrap:wrap;margin:16px 0;font-weight:750}
 .footlinks a{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
-.pinlink{display:inline-flex;align-items:center;gap:9px;font-weight:800;min-height:44px}
 .bottomnav{display:none}
 @media(max-width:860px){
   .hero-grid{grid-template-columns:1fr}
